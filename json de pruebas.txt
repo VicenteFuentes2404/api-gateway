@@ -1,0 +1,46 @@
+POST producto: 
+
+http://localhost:8081/productos/
+
+{
+  "id": 3,
+  "nombre": "Teclado Mecánico",
+  "precio": 75000
+}
+
+
+
+POST user:
+
+http://localhost:8084/user
+
+{
+  "idUser": 1,
+  "user": "vicente",
+  "email": "vicente@email.com",
+  "password": "123456",
+  "direction": "Santiago, Chile"
+}
+
+
+
+Comprar desde la API:
+
+http://localhost:8080/api/comprar
+
+
+{
+  "idOrder": 2,
+  "idProduct": 2,
+  "idUser": 1
+}
+
+
+
+Get orders:
+
+http://localhost:8082/orders
+
+
+
+
